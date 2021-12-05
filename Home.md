@@ -36,5 +36,5 @@ Blocks the camera's movement to a defined region.
 Changes the zoom scale of a camera, but will not change it's resolution.
 | Parameter | Description                         |
 |---------------|-----------------------------------------|
-| camera        | Camera struct returned from camera_init (Default: 1.0) |
-| zoom          | Zoom amount as a float|
+| camera        | Camera struct returned from camera_init |
+| zoom          | Zoom amount as a float (Default: 1.0)|
